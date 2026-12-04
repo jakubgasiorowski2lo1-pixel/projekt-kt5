@@ -315,7 +315,7 @@
         "s2"
       ],
       "progress": 30,
-      "notes": "4.12: 2 h, 11.12: 5 h, 18.12: 5 h, 8.01: 3 h. Wymaga listy I/O (zad. 5) i schematu pneumatycznego (zad. 6).",
+      "notes": "",
       "baselineStart": "2026-12-04",
       "baselineEnd": "2027-01-08",
       "id": "7.4",
@@ -477,6 +477,11 @@
     }
   ],
   "history": [
+    {
+      "ts": "2026-12-04T14:29:39.318Z",
+      "user": "jakubgasiorowski2lo1-pixel",
+      "text": "7.4 „Napisanie programu PLC”: notatki"
+    },
     {
       "ts": "2026-12-04T14:29:26.322Z",
       "user": "jakubgasiorowski2lo1-pixel",
