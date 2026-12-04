@@ -250,7 +250,7 @@
         "s1",
         "s2"
       ],
-      "progress": 15,
+      "progress": 35,
       "notes": "VII. Razem 40 h, rozłożone na piątki po ok. 5 h.",
       "baselineStart": "2026-11-20",
       "baselineEnd": "2027-01-22",
@@ -477,6 +477,11 @@
     }
   ],
   "history": [
+    {
+      "ts": "2026-12-04T14:28:53.734Z",
+      "user": "jakubgasiorowski2lo1-pixel",
+      "text": "7 „Program PLC”: postęp 15% → 35%"
+    },
     {
       "ts": "2026-11-27T17:04:12.228Z",
       "user": "jakubgasiorowski2lo1-pixel",
