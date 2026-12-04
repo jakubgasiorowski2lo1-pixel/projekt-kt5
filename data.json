@@ -299,7 +299,7 @@
         "s2"
       ],
       "progress": 70,
-      "notes": "27.11: 3 h, 4.12: 3 h. Wymaga założeń (zad. 1).",
+      "notes": "",
       "baselineStart": "2026-11-27",
       "baselineEnd": "2026-12-04",
       "id": "7.3",
@@ -477,6 +477,11 @@
     }
   ],
   "history": [
+    {
+      "ts": "2026-12-04T14:29:51.423Z",
+      "user": "jakubgasiorowski2lo1-pixel",
+      "text": "7.3 „Opracowanie algorytmu sterowania”: notatki"
+    },
     {
       "ts": "2026-12-04T14:29:39.318Z",
       "user": "jakubgasiorowski2lo1-pixel",
