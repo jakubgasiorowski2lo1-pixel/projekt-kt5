@@ -394,7 +394,7 @@
       "owners": [
         "s3"
       ],
-      "progress": 70,
+      "progress": 80,
       "notes": "Zaprojektowanie poza programem - określenie ilości ekranów",
       "baselineStart": "2026-11-20",
       "baselineEnd": "2026-11-27",
@@ -477,6 +477,11 @@
     }
   ],
   "history": [
+    {
+      "ts": "2026-12-11T14:22:41.569Z",
+      "user": "jakubgasiorowski2lo1-pixel",
+      "text": "8.1 „Zaprojektowanie wizualizacji”: postęp 70% → 80%"
+    },
     {
       "ts": "2026-12-11T14:22:22.540Z",
       "user": "jakubgasiorowski2lo1-pixel",
