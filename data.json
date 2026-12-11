@@ -408,7 +408,7 @@
       "owners": [
         "s3"
       ],
-      "progress": 35,
+      "progress": 45,
       "notes": "Implementacja zaprojektowanej wizualizacja w programie.\nProgres częściowo zależny od progresu Programu PLC.",
       "baselineStart": "2026-11-27",
       "baselineEnd": "2027-01-08",
@@ -477,6 +477,11 @@
     }
   ],
   "history": [
+    {
+      "ts": "2026-12-11T14:22:22.540Z",
+      "user": "jakubgasiorowski2lo1-pixel",
+      "text": "8.2 „Implementacja wizualizacji”: postęp 35% → 45%"
+    },
     {
       "ts": "2026-12-11T14:22:11.698Z",
       "user": "jakubgasiorowski2lo1-pixel",
