@@ -165,7 +165,7 @@
       "owners": [
         "s5"
       ],
-      "progress": 0,
+      "progress": 35,
       "notes": "IV.",
       "baselineStart": "2026-12-04",
       "baselineEnd": "2026-12-11",
@@ -477,6 +477,11 @@
     }
   ],
   "history": [
+    {
+      "ts": "2026-12-11T14:23:42.988Z",
+      "user": "jakubgasiorowski2lo1-pixel",
+      "text": "4 „Lista i koszty elementów układu”: postęp 0% → 35%"
+    },
     {
       "ts": "2026-12-11T14:23:33.742Z",
       "user": "jakubgasiorowski2lo1-pixel",
