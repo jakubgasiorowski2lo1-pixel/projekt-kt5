@@ -298,7 +298,7 @@
         "s1",
         "s2"
       ],
-      "progress": 70,
+      "progress": 100,
       "notes": "",
       "baselineStart": "2026-11-27",
       "baselineEnd": "2026-12-04",
@@ -477,6 +477,11 @@
     }
   ],
   "history": [
+    {
+      "ts": "2026-12-11T14:14:18.410Z",
+      "user": "jakubgasiorowski2lo1-pixel",
+      "text": "7.3 „Opracowanie algorytmu sterowania”: postęp 70% → 100%"
+    },
     {
       "ts": "2026-12-11T14:14:10.330Z",
       "user": "jakubgasiorowski2lo1-pixel",
