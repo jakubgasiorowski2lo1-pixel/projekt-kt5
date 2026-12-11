@@ -380,7 +380,7 @@
       "owners": [
         "s3"
       ],
-      "progress": 25,
+      "progress": 50,
       "notes": "VIII. Ekrany operatora; projekt HMI w tym samym projekcie TIA Portal.",
       "baselineStart": "2026-11-13",
       "baselineEnd": "2027-01-22",
@@ -477,6 +477,11 @@
     }
   ],
   "history": [
+    {
+      "ts": "2026-12-11T14:18:07.127Z",
+      "user": "jakubgasiorowski2lo1-pixel",
+      "text": "8 „Program HMI”: postęp 25% → 50%"
+    },
     {
       "ts": "2026-12-11T14:14:44.211Z",
       "user": "jakubgasiorowski2lo1-pixel",
