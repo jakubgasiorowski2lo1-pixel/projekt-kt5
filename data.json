@@ -314,7 +314,7 @@
         "s1",
         "s2"
       ],
-      "progress": 30,
+      "progress": 80,
       "notes": "",
       "baselineStart": "2026-12-04",
       "baselineEnd": "2027-01-08",
@@ -477,6 +477,11 @@
     }
   ],
   "history": [
+    {
+      "ts": "2026-12-11T14:14:33.858Z",
+      "user": "jakubgasiorowski2lo1-pixel",
+      "text": "7.4 „Napisanie programu PLC”: postęp 30% → 80%"
+    },
     {
       "ts": "2026-12-11T14:14:18.410Z",
       "user": "jakubgasiorowski2lo1-pixel",
