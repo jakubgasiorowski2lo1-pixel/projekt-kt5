@@ -348,7 +348,7 @@
         "s2",
         "s3"
       ],
-      "progress": 0,
+      "progress": 10,
       "notes": "15.01: 3 h, 22.01: 3 h. Symulacja pracy linii (np. PLCSIM), poprawki PLC i HMI.",
       "baselineStart": "2027-01-15",
       "baselineEnd": "2027-01-22",
@@ -477,6 +477,11 @@
     }
   ],
   "history": [
+    {
+      "ts": "2026-12-11T14:23:59.025Z",
+      "user": "jakubgasiorowski2lo1-pixel",
+      "text": "7.6 „Testowanie i poprawki”: postęp 0% → 10%"
+    },
     {
       "ts": "2026-12-11T14:23:42.988Z",
       "user": "jakubgasiorowski2lo1-pixel",
