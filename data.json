@@ -77,7 +77,7 @@
         "s4",
         "s5"
       ],
-      "progress": 0,
+      "progress": 75,
       "notes": "II. Sterownik PLC, czujniki i elementy wykonawcze.",
       "baselineStart": "2026-11-27",
       "baselineEnd": "2026-11-27",
@@ -477,6 +477,11 @@
     }
   ],
   "history": [
+    {
+      "ts": "2026-12-11T14:23:00.177Z",
+      "user": "jakubgasiorowski2lo1-pixel",
+      "text": "2 „Dobór elementów układu”: postęp 0% → 75%"
+    },
     {
       "ts": "2026-12-11T14:22:41.569Z",
       "user": "jakubgasiorowski2lo1-pixel",
