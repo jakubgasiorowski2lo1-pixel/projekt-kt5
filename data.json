@@ -193,7 +193,7 @@
       "owners": [
         "s5"
       ],
-      "progress": 0,
+      "progress": 70,
       "notes": "",
       "baselineStart": "2026-12-04",
       "baselineEnd": "2026-12-11",
@@ -477,6 +477,11 @@
     }
   ],
   "history": [
+    {
+      "ts": "2026-12-11T14:23:22.080Z",
+      "user": "jakubgasiorowski2lo1-pixel",
+      "text": "4.2 „Dobór elementów układu”: postęp 0% → 70%"
+    },
     {
       "ts": "2026-12-11T14:23:00.177Z",
       "user": "jakubgasiorowski2lo1-pixel",
